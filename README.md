@@ -8,7 +8,7 @@ Aplikasi prakiraan cuaca per jam untuk Jakarta. Dibangun dengan Ionic Vue, Vue 3
 npm install
 npm run dev
 ```
-
+atau
 ```bash
 ionic servce
 ```
