@@ -9,6 +9,10 @@ npm install
 npm run dev
 ```
 
+```bash
+ionic servce
+```
+
 ## Build
 
 ```bash
