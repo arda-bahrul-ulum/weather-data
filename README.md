@@ -10,7 +10,7 @@ npm run dev
 ```
 atau
 ```bash
-ionic servce
+ionic serve
 ```
 
 ## Build
